@@ -115,7 +115,8 @@ This project helped strengthen understanding of:
 
 ## Dashboard Preview
 
-(Add dashboard screenshot here)
+<img width="1666" height="1646" alt="customer_dashboard" src="https://github.com/user-attachments/assets/8dd73cfe-737f-4bfe-8cf7-7543ce1dc608" />
+
 
 ---
 
